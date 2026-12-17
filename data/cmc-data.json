@@ -1,7 +1,7 @@
 {
-  "fearGreed": 6,
+  "fearGreed": 5,
   "fearGreedClassification": "Extreme fear",
-  "btcDominance": 54.51,
+  "btcDominance": 54.37,
   "altseasonIndex": 45,
   "fedWatch": {
     "currentRate": {
@@ -22,34 +22,34 @@
   },
   "marketIndicators": {
     "vix": {
-      "value": 20.51,
+      "value": 20.38,
       "change": 0,
       "status": "elevated"
     },
     "dxy": {
-      "value": 106.18,
+      "value": 106.05,
       "change": 0
     },
     "gold": {
-      "value": 3726.9,
+      "value": 3714.2,
       "change": 0
     },
     "sp500": {
-      "value": 7179.04,
+      "value": 7196.6,
       "change": 0
     },
     "treasury10y": {
-      "value": 4.979,
+      "value": 4.971,
       "change": 0
     },
     "btcPrice": null,
     "ethPrice": null,
     "totalMarketCap": {
-      "value": 1737244868371.629,
-      "formatted": "$1.74T",
-      "change": 3.710615399067627
+      "value": 1724590938614.3328,
+      "formatted": "$1.72T",
+      "change": 0.9418313202646997
     }
   },
-  "lastUpdate": "2026-12-17T18:58:59.435Z",
+  "lastUpdate": "2026-12-17T22:40:33.236Z",
   "error": null
 }
