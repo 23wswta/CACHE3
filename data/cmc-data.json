@@ -1,8 +1,8 @@
 {
   "fearGreed": 8,
   "fearGreedClassification": "Extreme fear",
-  "btcDominance": 54.45,
-  "altseasonIndex": 44,
+  "btcDominance": 54.4,
+  "altseasonIndex": 45,
   "fedWatch": {
     "currentRate": {
       "range": "4.25-4.50%",
@@ -45,11 +45,11 @@
     "btcPrice": null,
     "ethPrice": null,
     "totalMarketCap": {
-      "value": 1731919886793.8352,
+      "value": 1732570287873.8677,
       "formatted": "$1.73T",
-      "change": -5.242179846785102
+      "change": -4.67363307551159
     }
   },
-  "lastUpdate": "2026-12-20T17:47:38.699Z",
+  "lastUpdate": "2026-12-20T20:47:20.280Z",
   "error": null
 }
